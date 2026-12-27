@@ -1,7 +1,7 @@
 ---
 title: Base y dimensión del espacio dual
 ---
-Una [[Aplicación lineal|aplicación lineal]] se puede definir de manera inequívoca a partir de las [[Imagen, preimagen y núcleo|imágenes]] de una [[Base o sistema generador minimal|base]] aplicando linealidad.
+Una [[Aplicación lineal|aplicación lineal]] se puede definir de manera inequívoca a partir de las [[Imagen, preimagen y núcleo|imágenes]] de una [[Base|base]] aplicando linealidad.
 
 >[!quote] Teorema
 >Sea $\mathcal{B} = \{v_1, \dots , v_n\}$ base de $V$ definimos $v^∗_i$ como la aplicación lineal tal que

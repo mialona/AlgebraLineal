@@ -1,7 +1,7 @@
 ---
 title: Cambio de coordenadas en una forma bilineal
 ---
-Si $f\colon V\times V\to\mathbb{F}$ es una [[Forma bilieal|forma bilineal]], $\mathcal{B}$ y $\mathcal{B}'$ son [[Base o sistema generador minimal|bases]] de $V$ con $P=c_{\mathcal{B}\mathcal{B}'}$ la [[Cambio de base|matriz de cambio]] entre ellas, $[v]_\mathcal{B}=X^t$, $[w]_\mathcal{B}=Y^t$ y $[v]_{\mathcal{B}'}=\hat{X}^t$, $[w]_{\mathcal{B}'}=\hat{Y}^t$ las [[Coordenadas en una base|coordenadas]] de $v$ y $w$ y $M=[f]_\mathcal{B}$ y $M'=[f]_{\mathcal{B}'}$ las [[Forma bilineal|matrices de Gram]] de la forma bilineal. Entonces tenemos dos expresiones coordenadas para $f$:
+Si $f\colon V\times V\to\mathbb{F}$ es una [[Forma bilieal|forma bilineal]], $\mathcal{B}$ y $\mathcal{B}'$ son [[Base|bases]] de $V$ con $P=c_{\mathcal{B}\mathcal{B}'}$ la [[Cambio de base|matriz de cambio]] entre ellas, $[v]_\mathcal{B}=X^t$, $[w]_\mathcal{B}=Y^t$ y $[v]_{\mathcal{B}'}=\hat{X}^t$, $[w]_{\mathcal{B}'}=\hat{Y}^t$ las [[Coordenadas|coordenadas]] de $v$ y $w$ y $M=[f]_\mathcal{B}$ y $M'=[f]_{\mathcal{B}'}$ las [[Forma bilineal|matrices de Gram]] de la forma bilineal. Entonces tenemos dos expresiones coordenadas para $f$:
 $$
 \begin{split}
 f(v,w)&=\hat{X}^tM'\hat{Y},\\

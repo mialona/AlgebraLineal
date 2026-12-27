@@ -3,7 +3,7 @@ title: Propiedades del producto tensorial
 ---
 >[!example] Proposición. Propiedades del producto tensorial
 >Sean $V_1,\dots,V_n$ una serie de $\mathbb{F}$-[[Espacio vectorial|espacio vectoriales]] y consideramos su [[Producto tensorial|producto tensorial]] $V_1\otimes\cdots\otimes V_n$.
->1. Un modo de [[Sistema generador|generarlo]], que no de tener una [[Base o sistema generador minimal|base]], es
+>1. Un modo de [[Conjunto generador|generarlo]], que no de tener una [[Base|base]], es
 >$$
 >V_1\otimes\cdots\otimes V_n=\text{Gen}\langle v_1\otimes\cdots\otimes v_N : v_i\in V,i=1,\dots,n\rangle.
 >$$
@@ -55,7 +55,7 @@ title: Propiedades del producto tensorial
 >$$
 
 >[!example] Proposición. Dual
->Sean $V_1,\dots,V_n$ una serie de $\mathbb{F}$-espacios vectoriales de [[Dimensión de un espacio vectorial|dimensión]] finita. Se tiene que
+>Sean $V_1,\dots,V_n$ una serie de $\mathbb{F}$-espacios vectoriales de [[Dimensión|dimensión]] finita. Se tiene que
 >$$
 >(V_1\otimes\cdots\otimes V_n)^*\cong V_1^*\otimes\cdots\otimes V_n^*.
 >$$

@@ -1,7 +1,7 @@
 ---
 title: Matriz de Gram de un producto escalar
 ---
-Dado un [[Producto escalar|producto escalar]] $\langle\cdot,\cdot\rangle\colon V\times V\to\mathbb{F}$ y una [[Base o sistema generador minimal|base]] $\mathcal{B}=\{v_1,\dots,v_n\}$ usando la [[Producto escalar|sesquilinealidad]] de la aplicación obtenemos que
+Dado un [[Producto escalar|producto escalar]] $\langle\cdot,\cdot\rangle\colon V\times V\to\mathbb{F}$ y una [[Base|base]] $\mathcal{B}=\{v_1,\dots,v_n\}$ usando la [[Producto escalar|sesquilinealidad]] de la aplicación obtenemos que
 $$
 \langle v,w\rangle =\langle x_1v_1+\cdots+x_nv_n,y_1v_1+\cdot+y_nv_n\rangle=\sum_{i=1}^n\sum_{j=1}^nx_i\langle v_i,v_j\rangle \overline{y_j}=(x_1,\dots,x_n)\begin{pmatrix}
 \langle v_1,v_1\rangle&\cdots&\langle v_1,v_n\rangle\\

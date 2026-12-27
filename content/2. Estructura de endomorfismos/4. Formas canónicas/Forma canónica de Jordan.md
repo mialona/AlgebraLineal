@@ -2,7 +2,7 @@
 title: Forma canónica de Jordan
 ---
 >[!quote] Teorema: Forma canónica de Jordan
->Sea $f : V \rightarrow V$ una [[Aplicación lineal|aplicación lineal]] cuyo [[Polinomio característico|polinomio característico]] es de la forma $(x - λ_1)^{e_1} \dots (x - \lambda_k)^{e_k}$. Existe una [[Base o sistema generador minimal|base]] de $V$ de modo que la [[Aplicación y matriz coordenada|matriz coordenada]] de $f$ está formada por bloques diagonales de la forma
+>Sea $f : V \rightarrow V$ una [[Aplicación lineal|aplicación lineal]] cuyo [[Polinomio característico|polinomio característico]] es de la forma $(x - λ_1)^{e_1} \dots (x - \lambda_k)^{e_k}$. Existe una [[Base|base]] de $V$ de modo que la [[Aplicación y matriz coordenada|matriz coordenada]] de $f$ está formada por bloques diagonales de la forma
 >$$
 > \begin{pmatrix}  
 > \lambda_j & 0 & 0 & \dots & 0 & 0\\  

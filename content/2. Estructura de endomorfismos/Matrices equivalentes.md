@@ -6,7 +6,7 @@ $$
 A=PBQ.
 $$
 >[!warning] Observación
->Dos matrices son equivalentes si y solo si son las [[Aplicación y matriz coordenada|matrices coordenadas]] de una misma [[Aplicación lineal|aplicación lineal]] $f\colon V\to W$ en diferentes [[Base o sistema generador minimal|bases]]. Es decir, si y solo si existen bases $\mathcal{B}_V,\,\mathcal{B}_V'$ de $V$ y $\mathcal{B}_W,\,\mathcal{B}_W'$ tales que
+>Dos matrices son equivalentes si y solo si son las [[Aplicación y matriz coordenada|matrices coordenadas]] de una misma [[Aplicación lineal|aplicación lineal]] $f\colon V\to W$ en diferentes [[Base|bases]]. Es decir, si y solo si existen bases $\mathcal{B}_V,\,\mathcal{B}_V'$ de $V$ y $\mathcal{B}_W,\,\mathcal{B}_W'$ tales que
 >$$
 >A=[f]_{\mathcal{B}_W\mathcal{B}_V},\quad B=[f]_{\mathcal{B}'_W\mathcal{B}'_V}.
 >$$

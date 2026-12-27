@@ -10,7 +10,7 @@ Para conocer el número de cadenas de bloques de una determinada longitud podemo
 >$$
 
 >[!tip] Técnica: Calcular la cabeza de cadenas que no son las más largas
->Para encontrar los vectores iniciales de longitud $i$ de la siguiente figura, señalados por un cuadrado ■, debemos completar una [[Base o sistema generador minimal|base]] de
+>Para encontrar los vectores iniciales de longitud $i$ de la siguiente figura, señalados por un cuadrado ■, debemos completar una [[Base|base]] de
 >$$
 >\text{ker }p(f)^{i-1} \oplus W_1 \oplus W2 \oplus W_n
 >$$

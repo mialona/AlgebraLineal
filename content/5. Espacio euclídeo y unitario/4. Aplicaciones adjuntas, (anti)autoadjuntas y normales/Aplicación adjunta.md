@@ -6,7 +6,7 @@ title: Aplicación adjunta
 >$$
 >\langle f(v),w\rangle=\langle v,f^*(w)\rangle.
 >$$
->Si la [[Aplicación y matriz coordenada|matriz coordenada]] de $f$ respecto de una [[Base o sistema generador minimal|base]] $T$ [[Ortogonalidad en productos escalares|ortonormada]] es $A$ entonces la de $f^*$ es $A^*=\overline{A^t}$.
+>Si la [[Aplicación y matriz coordenada|matriz coordenada]] de $f$ respecto de una [[Base|base]] $T$ [[Ortogonalidad en productos escalares|ortonormada]] es $A$ entonces la de $f^*$ es $A^*=\overline{A^t}$.
 >
 
 La aplicación lineal $f^*$ tal que $\langle f(v),w\rangle=\langle v,f^*(w)\rangle$ se dice ==adjunta== de $f$. Si $f=f^*$ entonces $f$ se dice ==autoadjunta== o ==hermitiana== ,y si $f^*=-f$ se dice ==antiautoadjunta==.

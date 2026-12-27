@@ -1,7 +1,7 @@
 ---
 title: Base de cadenas de bloques
 ---
-Una [[Base o sistema generador minimal|base]] de $\text{ker }p(f)^n$ formada por ==cadenas de bloques== se puede representar mediante el siguiente diagrama donde los puntos representan bloques de vectores, cada uno con base $\{v, f(v), \dots , f^{\text{deg }p(x)-1} (v)\}$.
+Una [[Base|base]] de $\text{ker }p(f)^n$ formada por ==cadenas de bloques== se puede representar mediante el siguiente diagrama donde los puntos representan bloques de vectores, cada uno con base $\{v, f(v), \dots , f^{\text{deg }p(x)-1} (v)\}$.
 
 ![Diagrama de cadenas](cadenas.png)
 

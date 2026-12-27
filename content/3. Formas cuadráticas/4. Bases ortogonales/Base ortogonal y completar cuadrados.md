@@ -1,7 +1,7 @@
 ---
 title: Base ortogonal y completar cuadrados
 ---
-Sea $Q$ una [[Forma cuadrática|forma cuadrática]] y $f$ su [[Forma polar|forma polar]]. Una [[Base o sistema generador minimal|base]] $\{v_1,\dots,v_n\}$ se dice ==base ortogonal== si
+Sea $Q$ una [[Forma cuadrática|forma cuadrática]] y $f$ su [[Forma polar|forma polar]]. Una [[Base|base]] $\{v_1,\dots,v_n\}$ se dice ==base ortogonal== si
 $$
 f(v_i,v_j)=0,\quad i\neq j.
 $$

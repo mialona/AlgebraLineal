@@ -2,7 +2,7 @@
 title: Matriz compañera de un polinomio
 ---
 >[!example] Proposición
->Sea $v\in V$ un vector no nulo con [[Polinomio mínimo de un vector|polinomio mínimo]] $m_v(x)=a_0+a_1x+\cdots+a_{k-1}x^{k-1}+x^k$, entonces $\mathcal{B}=\{v,f(v),\dots,f^{k-1}(v)\}$ es una [[Base o sistema generador minimal|base]] de $\mathbb{F}[x](f)(v)$, en particular $\text{dim}\,\mathbb{F}[x](f)(v)=\text{deg}\, m_v(x)=k$. Además, en dicha base, el [[Aplicación lineal|endomorfismo]] restringido a $\mathbb{F}[x](f)(v)$ tiene por [[Aplicación y matriz coordenada|matriz coordenada]]
+>Sea $v\in V$ un vector no nulo con [[Polinomio mínimo de un vector|polinomio mínimo]] $m_v(x)=a_0+a_1x+\cdots+a_{k-1}x^{k-1}+x^k$, entonces $\mathcal{B}=\{v,f(v),\dots,f^{k-1}(v)\}$ es una [[Base|base]] de $\mathbb{F}[x](f)(v)$, en particular $\text{dim}\,\mathbb{F}[x](f)(v)=\text{deg}\, m_v(x)=k$. Además, en dicha base, el [[Aplicación lineal|endomorfismo]] restringido a $\mathbb{F}[x](f)(v)$ tiene por [[Aplicación y matriz coordenada|matriz coordenada]]
 >$$
 >C_{m_v(x)}=\begin{pmatrix}
 >0&0&\cdots&0&-a_0\\

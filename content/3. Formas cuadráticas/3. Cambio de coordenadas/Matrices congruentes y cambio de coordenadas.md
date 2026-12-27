@@ -1,7 +1,7 @@
 ---
 title: Matrices congruentes y cambio de coordenadas
 ---
-Si $Q$ es una [[Forma cuadrática|forma cuadrática]] en $V$, $\mathcal{B}$ y $\mathcal{B}'$ son [[Base o sistema generador minimal|bases]] de $V$ con $P=c_{\mathcal{B}\mathcal{B}'}$ la [[Cambio de base|matriz de cambio]] entre ellas, $[v]_\mathcal{B}=X^t$ y $[v]_{\mathcal{B}'}=\hat{X}^t$ las [[Coordenadas en una base|coordenadas]] de un vector y $A=[Q]_\mathcal{B}$ y $B=[Q]_{\mathcal{B}'}$ las [[Forma cuadrática|matrices de Gram]] de la forma cuadrática. Entonces tenemos dos expresiones coordenadas para $Q$:
+Si $Q$ es una [[Forma cuadrática|forma cuadrática]] en $V$, $\mathcal{B}$ y $\mathcal{B}'$ son [[Base|bases]] de $V$ con $P=c_{\mathcal{B}\mathcal{B}'}$ la [[Cambio de base|matriz de cambio]] entre ellas, $[v]_\mathcal{B}=X^t$ y $[v]_{\mathcal{B}'}=\hat{X}^t$ las [[Coordenadas|coordenadas]] de un vector y $A=[Q]_\mathcal{B}$ y $B=[Q]_{\mathcal{B}'}$ las [[Forma cuadrática|matrices de Gram]] de la forma cuadrática. Entonces tenemos dos expresiones coordenadas para $Q$:
 $$
 \begin{split}
 Q(v)&=\hat{X}^tB\hat{X},\\

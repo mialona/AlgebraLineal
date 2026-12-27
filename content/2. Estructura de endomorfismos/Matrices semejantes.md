@@ -7,7 +7,7 @@ A=PBP^{-1}.
 $$
 
 >[!warning] Observación
->Dos matrices $A$ y $B$ semejantes son también [[Matrices semejantes|semejantes]]. Además dos matrices son equivalentes si y solo si las dos son [[Aplicación y matriz coordenada|matrices coordenadas]] de un mismo [[Aplicación lineal|endomorfismo]] en diferentes [[Base o sistema generador minimal|bases]]. Es decir, si existe $f\colon V\to V$ y bases $\mathcal{B}_1,\,\mathcal{B}_2$ tales que
+>Dos matrices $A$ y $B$ semejantes son también [[Matrices semejantes|semejantes]]. Además dos matrices son equivalentes si y solo si las dos son [[Aplicación y matriz coordenada|matrices coordenadas]] de un mismo [[Aplicación lineal|endomorfismo]] en diferentes [[Base|bases]]. Es decir, si existe $f\colon V\to V$ y bases $\mathcal{B}_1,\,\mathcal{B}_2$ tales que
 >$$
 >A=[f]_{\mathcal{B}_1\mathcal{B}_1},\quad B=[f]_{\mathcal{B}_2\mathcal{B}_2}.
 >$$

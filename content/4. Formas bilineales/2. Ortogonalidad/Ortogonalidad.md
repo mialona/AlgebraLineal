@@ -4,7 +4,7 @@ title: Ortogonalidad
 Sea $f\colon V\times V\to \mathbb{F}$ una [[Forma bilineal]] simétrica o antisimétrica y $u,v,v_i\in V$:
 - Dos vectores $u,v$ se dicen ==ortogonales==, y se denota $u\perp v$, si $f(u,v)=0$.
 - $u$ se dice ==isótropo== si $f(u,u)=0$. En otro caso se dice ==anisótropo==.
-- Un conjunto de vectores $\{v_1,\dots,v_r\}$ se dice ==ortogonal== si $f(v_i,v_j)=0$ siempre que $i\neq j$. Una [[Base o sistema generador minimal|base]] formada por vectores ortogonales se dice ==base ortogonal==.
+- Un conjunto de vectores $\{v_1,\dots,v_r\}$ se dice ==ortogonal== si $f(v_i,v_j)=0$ siempre que $i\neq j$. Una [[Base|base]] formada por vectores ortogonales se dice ==base ortogonal==.
 Si además $S\leq V$:
 - El ==subespacio ortogonal== de $S$ se define como
 $$
@@ -19,7 +19,7 @@ $$
 >Observa que si $f$ no es ni simétrica ni antisimétrica no tiene sentido hablar de ortogonalidad, puesto que puede ocurrir que $f(u,v)=0$ pero $f(v,u)\neq 0$.
 
 >[!tip] Técnica: Calcular subespacios ortogonales
->Para calcular el subespacio ortogonal a $S$ basta calcular los vectores que son ortogonales a un [[Sistema generador|conjunto generador]], es decir, si $S=\text{Gen}\langle s_1,\dots,s_k\rangle$ entonces
+>Para calcular el subespacio ortogonal a $S$ basta calcular los vectores que son ortogonales a un [[Conjunto generador|conjunto generador]], es decir, si $S=\text{Gen}\langle s_1,\dots,s_k\rangle$ entonces
 >$$
 >S^\perp=\{v\in V : f(v,s_1)=\cdots=f(v,s_k)=0\}.
 >$$ 
@@ -29,7 +29,7 @@ $$
 >$$
 >M\begin{pmatrix}x_1\\\vdots\\x_n\end{pmatrix}=0
 >$$
->donde $[v]_\mathcal{B}=(x_1,\dots,x_n)$ son las [[Coordenadas en una base|coordenadas]] de $v$ en la base $\mathcal{B}$.
+>donde $[v]_\mathcal{B}=(x_1,\dots,x_n)$ son las [[Coordenadas|coordenadas]] de $v$ en la base $\mathcal{B}$.
 
 >[!quote] Teorema: Fórmula de la dimensión
 >Sea $f\colon V\times V\to\mathbb{F}$ una forma bilineal simétrica o antisimétrica y $S$ un [[Subespacio vectorial|subespacio]] de $V$. Se tiene que

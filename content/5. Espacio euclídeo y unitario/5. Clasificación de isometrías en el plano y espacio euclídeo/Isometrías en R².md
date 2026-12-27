@@ -2,7 +2,7 @@
 title: Isometrías en R²
 ---
 >[!tip] Técnica: ¿Cómo podemos distinguir en qué caso estamos?
->Haciendo uso de invariantes como el [[Polinomio característico|polinomio característico]], la [[Rango y traza de una matriz|traza]], el determinante, los [[Valor y vector propio|valores propios]]... Estos son independientes de la [[Base o sistema generador minimal|base]].
+>Haciendo uso de invariantes como el [[Polinomio característico|polinomio característico]], la [[Rango y traza de una matriz|traza]], el determinante, los [[Valor y vector propio|valores propios]]... Estos son independientes de la [[Base|base]].
 
 |                                                 Forma<br>canónica                                                  |                     Interpretación<br>geométrica                      |          $p_A(x)$          | $\text{det }A$ |  $\text{tr }A$  |                                           VAP                                           |
 | :----------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------: | :------------------------: | :------------: | :-------------: | :-------------------------------------------------------------------------------------: |

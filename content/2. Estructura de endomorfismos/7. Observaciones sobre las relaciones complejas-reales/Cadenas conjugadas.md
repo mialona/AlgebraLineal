@@ -1,7 +1,7 @@
 ---
 title: Cadenas conjugadas
 ---
-Si $V$ es un $\mathbb{R}$-[[Espacio vectorial|espacio vectorial]], $f\colon V\to V$ un [[Aplicación lineal|endomorfismo]] y $p_f(x)$ su [[Endomorfismo raíz de un polinomio|polinomio característico]], sus raíces en $\mathbb{C}$ son conjugadas, es decir, si $\lambda=a+bi$ es una raíz, $\bar{\lambda}=a-bi$ también lo es. Si $\mathcal{B}=\{u_1,\dots,u_m\}$ es una $\mathbb{R}$-[[Base o sistema generador minimal|base]] de $V$, podemos extender los escalares y crear un espacio vectorial $V_{\mathbb{C}}$ con la misma base y considerar el mismo endomorfismo. En este nuevo espacio podemos conjugar vectores
+Si $V$ es un $\mathbb{R}$-[[Espacio vectorial|espacio vectorial]], $f\colon V\to V$ un [[Aplicación lineal|endomorfismo]] y $p_f(x)$ su [[Endomorfismo raíz de un polinomio|polinomio característico]], sus raíces en $\mathbb{C}$ son conjugadas, es decir, si $\lambda=a+bi$ es una raíz, $\bar{\lambda}=a-bi$ también lo es. Si $\mathcal{B}=\{u_1,\dots,u_m\}$ es una $\mathbb{R}$-[[Base|base]] de $V$, podemos extender los escalares y crear un espacio vectorial $V_{\mathbb{C}}$ con la misma base y considerar el mismo endomorfismo. En este nuevo espacio podemos conjugar vectores
 $$
 v=\lambda_1u_1+\cdots+\lambda_mu_m\Rightarrow \bar{v}=\bar{\lambda_1}u_1+\cdots+\bar{\lambda_m}u_m.
 $$

@@ -22,13 +22,13 @@ $$
 0\quad &\text{si }i\neq j
 \end{split}\right.
 $$
-Si el conjunto original era una [[Base o sistema generador minimal|base]] entonces se llama ==base ortonormal== o ==base ortonormada==.
+Si el conjunto original era una [[Base|base]] entonces se llama ==base ortonormal== o ==base ortonormada==.
 
 >[!warning] Observación
 >La [[Matriz de Gram de un producto escalar|matriz de Gram]] del producto escalar en una base ortonormada es siempre la identidad $I_n$.
 
 >[!abstract] Lema. Coordenadas en una base ortonormada
->Un vector $v\in V$ en una base ortonormada $\mathcal{B}=\{v_1,\dots,v_n\}$ de $V$ tiene [[Coordenadas en una base|coordenadas]]
+>Un vector $v\in V$ en una base ortonormada $\mathcal{B}=\{v_1,\dots,v_n\}$ de $V$ tiene [[Coordenadas|coordenadas]]
 >$$
 >[v]_\mathcal{B}=(\langle v,v_1\rangle,\dots,\langle v,v_n\rangle).
 >$$

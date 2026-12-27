@@ -9,5 +9,5 @@ title: Diagonalización simultánea
 >se tiene que $S_f(\lambda)$ es $g$-[[Subespacio invariante|invariante]].
 
 >[!quote] Teorema. Diagonalización simultánea
->Sean $f,g\in\text{End}(V)$ [[Diagonalización|diagonalizable]], tale que $f\circ g=g\circ f$. Entonces existe una [[Base o sistema generador minimal|base]] común donde ambos endomorfismos son diagonales.
+>Sean $f,g\in\text{End}(V)$ [[Diagonalización|diagonalizable]], tale que $f\circ g=g\circ f$. Entonces existe una [[Base|base]] común donde ambos endomorfismos son diagonales.
 

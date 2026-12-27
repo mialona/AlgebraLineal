@@ -8,7 +8,7 @@ Q\colon V&\to\mathbb{F}\\
 v&\mapsto Q(v)=\sum_{i=1}^n\sum_{j=1}^n\alpha_{ij}x_ix_j
 \end{split},
 $$
-donde las [[Coordenadas en una base|coordenadas]] son $[v]_\mathcal{B}=(x_1,\dots,x_n)$, se dice ==forma cuadrática==.
+donde las [[Coordenadas|coordenadas]] son $[v]_\mathcal{B}=(x_1,\dots,x_n)$, se dice ==forma cuadrática==.
 
 >[!bug] Test
 >Siempre que trabajemos con formas cuadráticas asumiremos que en el cuerpo $\mathbb{F}$ se cumple que $1+1\neq 0$, es decir, que la característica del [[Cuerpo|cuerpo]] no es dos.

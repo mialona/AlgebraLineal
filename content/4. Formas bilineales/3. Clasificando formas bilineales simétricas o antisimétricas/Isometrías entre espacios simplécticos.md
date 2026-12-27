@@ -2,7 +2,7 @@
 title: Isometrías entre espacios simplecticos
 ---
 >[!quote] Teorema
->Si $(V,f)$ es un [[Forma bilineal|espacio vectorial simpléctico]] de [[Dimensión de un espacio vectorial|dimensión]] $n$, entonces existe una [[Base o sistema generador minimal|base]] $\mathcal{B}$ de $V$ de tal modo que la [[Matriz de Gram de una forma bilineal|matriz coordenada]] en dicha base es (expresada en bloques)
+>Si $(V,f)$ es un [[Forma bilineal|espacio vectorial simpléctico]] de [[Dimensión|dimensión]] $n$, entonces existe una [[Base|base]] $\mathcal{B}$ de $V$ de tal modo que la [[Matriz de Gram de una forma bilineal|matriz coordenada]] en dicha base es (expresada en bloques)
 >$$
 >\begin{pmatrix}
 >0_s&I_s&0_{s\times k}\\

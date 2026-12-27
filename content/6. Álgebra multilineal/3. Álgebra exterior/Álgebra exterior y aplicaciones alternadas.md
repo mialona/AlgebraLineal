@@ -56,7 +56,7 @@ $$
 >3. $v_1\wedge\cdots\wedge(\alpha v_i+\beta v_i')\wedge\cdots\wedge v_n=\alpha\cdot(v_1\wedge\cdots\wedge v_i\wedge\cdots\wedge v_n)+\beta\cdot(v_1\wedge\cdots\wedge v'_i\wedge\cdots\wedge v_n)$.
 
 >[!quote] Teorema. Base de $\Lambda^n V$
->Sea $\{e_1,\dots,e_n\}$ una [[Base o sistema generador minimal|base]] de $V$. Se tiene que:
+>Sea $\{e_1,\dots,e_n\}$ una [[Base|base]] de $V$. Se tiene que:
 >1. Si $k>\text{dim}\, V$ entonces $\Lambda^k V=0$.
 >2. Si $k\leq\text{dim}\, V$ entonces
 >$$

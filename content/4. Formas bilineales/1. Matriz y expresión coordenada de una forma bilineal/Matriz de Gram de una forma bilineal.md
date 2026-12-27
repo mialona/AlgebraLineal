@@ -1,7 +1,7 @@
 ---
 title: Matriz de Gram de una forma bilineal
 ---
-Dada una [[Forma bilineal|forma bilineal]] $f\colon V\times V\to\mathbb{F}$ y una [[Base o sistema generador minimal|base]] $\mathcal{B}=\{v_1,\dots,v_n\}$ usando la bilinealidad de $f$ tenemos que
+Dada una [[Forma bilineal|forma bilineal]] $f\colon V\times V\to\mathbb{F}$ y una [[Base|base]] $\mathcal{B}=\{v_1,\dots,v_n\}$ usando la bilinealidad de $f$ tenemos que
 $$
 f(v,w)=f(x_1v_1+\cdots+x_nv_n,y_1v_1+\cdot+y_nv_n)=\sum_{i=1}^n\sum_{j=1}^nx_if(v_i,v_j)y_j=(x_1,\dots,x_n)\begin{pmatrix}
 f(v_1,v_1)&\cdots&f(v_1,v_n)\\
@@ -24,7 +24,7 @@ f(v,w)=X^tMY.
 $$
 
 >[!warning] Observación
->Si tomamos una matriz cuadrada cualquiera $M$ y definimos $f(v,w)=X^t MY$, donde $X$ son las [[Coordenadas en una base|coordenadas]] de $v$ e $Y$ las de $w$, entonces $f$ cumple automáticamente todas las condiciones para ser una forma bilinea.
+>Si tomamos una matriz cuadrada cualquiera $M$ y definimos $f(v,w)=X^t MY$, donde $X$ son las [[Coordenadas|coordenadas]] de $v$ e $Y$ las de $w$, entonces $f$ cumple automáticamente todas las condiciones para ser una forma bilinea.
 
 >[!abstract] Lema
 >Sea $f\colon V\times V\to\mathbb{F}$ una forma bilineal y $\mathcal{B}$ una base de $V$. Si $\alpha_{ij}$ son constantes tales que $f(v,w)=\sum_{i=1}^n\sum_{j=1}^n x_i\alpha_{ij}y_j$ siempre que $[v]_{\mathcal{B}}=(x_1,\dots,x_n)$ y $[w]_{\mathcal{B}}=(y_1,\dots,y_n)$, entonces $\alpha_{ij}=f(v_i,v_j)$ son las entradas de la matriz coordenada de $f$ respecto de la base $\mathcal{B}$.

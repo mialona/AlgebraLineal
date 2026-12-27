@@ -5,7 +5,7 @@ title: Cálculo de bases ortogonales
 >Todo [[Forma bilineal|espacio vectorial ortogonal]] posee [[Ortogonalidad|bases ortogonales]] (si $\text{car}\,\mathbb{F}\neq 2$).
 
 >[!warning] Observación
->Una forma de obtener una base ortogonal del espacio ortogonal $(V,f)$ consiste en formar la [[Forma cuadrática|forma cuadrática]] $Q(v)=f(v,v)$ con [[Forma cuadrática|matriz de Gram]] $M$ en una [[Base o sistema generador minimal|base]] $\mathcal{B}$ y [[Base ortogonal y completar cuadrados|completar cuadrados]] para llegar a una matriz $P$ tal que
+>Una forma de obtener una base ortogonal del espacio ortogonal $(V,f)$ consiste en formar la [[Forma cuadrática|forma cuadrática]] $Q(v)=f(v,v)$ con [[Forma cuadrática|matriz de Gram]] $M$ en una [[Base|base]] $\mathcal{B}$ y [[Base ortogonal y completar cuadrados|completar cuadrados]] para llegar a una matriz $P$ tal que
 >$$
 >P^tMP=\text{diag}(\alpha_1,\dots,\alpha_r,0,\dots,0).
 >$$
